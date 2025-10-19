@@ -1,0 +1,1 @@
+web: java -jar target/lab07_2567_one_many-0.0.1-SNAPSHOT.jar
